@@ -16,12 +16,17 @@
         "@types/axios": "^0.14.0",
         "@types/cookie-parser": "^1.4.3",
         "@types/express": "^5.0.0",
-        "axios": "^1.6.2",
+        "axios": "^1.21.1",
         "cookie-parser": "^1.4.6",
         "express": "^5.0.0",
         "typescript": "^5.1.6"
     },
     "devDependencies": {
         "nodemon": "^3.1.0"
+    },
+    "overrides": {
+        "express": {
+            "proxy-addr": "2.0.8"
+        }
     }
 }
