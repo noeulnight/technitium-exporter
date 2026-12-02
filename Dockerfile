@@ -1,4 +1,4 @@
-FROM node:22-alpine
+FROM node:22.23.5-alpine
 
 RUN mkdir /opt/exporter /.npm
 WORKDIR /opt/exporter
