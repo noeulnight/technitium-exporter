@@ -1,7 +1,5 @@
 FROM node:22.23.5-alpine
 
-RUN apk upgrade --no-cache
-
 RUN mkdir /opt/exporter /.npm
 WORKDIR /opt/exporter
 
